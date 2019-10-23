@@ -7,7 +7,7 @@ This document lists down the literature survey links for every layer
 
 ##  Frameworks for P2P layer
 How blockchain uses P2P network, is explained here
-[P2P Network Introduction](https://bitcoin.org/en/p2p-network-guide#introduction)
+[P2P Network Introduction](https://bitcoin.org/en/p2p-network-guide#introduction) and [this presentation](http://itcourses.eu/files/blockchainseminar/p2p_in_blockchain.pdf)
 
 [Libp2p](https://github.com/libp2p) provides p2p implementation in multiple languages. This has been widely used by projects like [Exonum](https://github.com/exonum/exonum), [Substrate](https://github.com/paritytech/substrate).
 
