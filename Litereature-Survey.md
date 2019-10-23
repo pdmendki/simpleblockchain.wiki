@@ -5,5 +5,7 @@ Node architecture looks like
 ***
 This document lists down the literature survey links for every layer
 
-# Frameworks for P2P layer
+##  Frameworks for P2P layer
+How blockchain uses P2P network, is explained here
+[P2P Network Introduction](https://bitcoin.org/en/p2p-network-guide#introduction)
 
