@@ -22,4 +22,4 @@ Set of consensus algorithms can be implemented, we are going to start with these
 * Practical Byzantine Fault Tolerance - PBFT (http://pmg.csail.mit.edu/papers/osdi99.pdf)
 
 ##  Application Layer
-REST APIs will be exposed and client can use these APIs to interact with the blockchain.
+Application layer will consume the REST APIs to interact with the blockchain.
