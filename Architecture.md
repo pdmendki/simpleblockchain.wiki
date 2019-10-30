@@ -13,4 +13,5 @@ How blockchain uses P2P network, is explained here
 
 ##  Storage
 Rocksdb (https://github.com/facebook/rocksdb) is used to persist the data locally in nodes.
-This has been used by blockchain implementations like libra and exonum
+This has been used by blockchain implementations like libra and exonum.
+Rust bindings are available for rocksdb (https://github.com/rust-rocksdb/rust-rocksdb)
