@@ -15,3 +15,11 @@ How blockchain uses P2P network, is explained here
 Rocksdb (https://github.com/facebook/rocksdb) is used to persist the data locally in nodes.
 This has been used by blockchain implementations like libra and exonum.
 Rust bindings are available for rocksdb (https://github.com/rust-rocksdb/rust-rocksdb)
+
+##  Consensus
+Set of consensus algorithms can be implemented, we are going to start with these two
+* Proof of Authority (PoA)
+* Practical Byzantine Fault Tolerance - PBFT (http://pmg.csail.mit.edu/papers/osdi99.pdf)
+
+##  API Layer
+REST APIs will be exposed and client can use these APIs to interact with the blockchain.
